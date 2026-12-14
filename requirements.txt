@@ -4,6 +4,9 @@ psycopg[binary]==3.3.9
 python-dotenv==1.2.4
 langchain==1.5.2
 langchain-google-genai==4.5.3
+# Интеграция с локальной Ollama вместо облачного Google
+# Эта библиотека содержит классы OllamaEmbeddings (для векторов) и ChatOllama (для генерации ответов)
+langchain-ollama==1.2.0
 fastapi==0.165.0
 uvicorn==0.55.0
 SQLAlchemy==2.0.58

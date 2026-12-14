@@ -135,12 +135,6 @@ def main():
     )
 
     if "agent" in sys.argv:
-        agent = create_agent(
-                model=llm,
-                tools=[search_base],
-                system_prompt=SYSTEM_PROMPT + \
-                    "\nПеред ответом пользователю о проекте найди дополнительную инфу через search_base"
-            )
 
     while True:
         question = input("Введите вопрос: ")
